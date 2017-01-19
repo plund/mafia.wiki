@@ -1,5 +1,5 @@
-# Welcome to the mafia wiki!
+## Welcome to the mafia wiki!
 
-Anyone wishing to run the Tracker or contribute are welcome. Just leave me a note.
+Anyone wishing to run the Mafia Game Tracker or possibly contribute are welcome. Just leave me a note.
 
 Rgds, Peter
